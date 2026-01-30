@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>Villa Vocabulary</title>
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --card: #ffffff;
+      --text: #333;
+      --primary: #2c7be5;
+      --muted: #666;
+      --border: #eee;
+    }
+    body.dark {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #e5e7eb;
+      --primary: #60a5fa;
+      --muted: #9ca3af;
+      --border: #334155;
+    }
+    body {
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      margin: 0;
+      padding: 20px;
+      color: var(--text);
+      transition: background 0.4s, color 0.4s;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      animation: fadeDown 0.8s ease;
+    }
+    .toggle {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 30px;
+    }
+    .toggle button {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 14px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .toggle button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+    .category {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 22px;
+      margin-bottom: 28px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      animation: fadeUp 0.7s ease;
+    }
+    .category h2 {
+      margin-top: 0;
+      color: var(--primary);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    th, td {
+      padding: 10px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: rgba(0,0,0,0.03);
+    }
+    tr {
+      transition: background 0.2s;
+    }
+    tr:hover {
+      background: rgba(44,123,229,0.08);
+    }
+    .sentence {
+      margin-top: 14px;
+      padding: 14px;
+      background: rgba(0,0,0,0.03);
+      border-left: 4px solid var(--primary);
+      border-radius: 10px;
+      animation: pop 0.5s ease;
+    }
+    .eng { font-weight: 600; }
+    .read { color: var(--muted); font-size: 0.9em; }
+    .thai { margin-top: 4px; }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes pop {
+      from { transform: scale(0.95); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<h1>📘 คำศัพท์และประโยคสำหรับวิลล่า</h1>
+<div class="toggle">
+  <button onclick="toggleMode()">🌙 / ☀️ เปลี่ยนโหมด</button>
+</div>
+
+
+<div class="category">
+  <h2>🏡 หมวดที่พัก / ประเภทวิลล่า</h2>
+  <table>
+    <tr><th>English</th><th>คำอ่าน</th><th>ความหมาย</th></tr>
+    <tr><td>Villa</td><td>วิล-ล่า</td><td>วิลล่า</td></tr>
+    <tr><td>Private villa</td><td>ไพร-เวท วิล-ล่า</td><td>วิลล่าส่วนตัว</td></tr>
+    <tr><td>Luxury villa</td><td>ลัก-ชู-รี่ วิล-ล่า</td><td>วิลล่าหรู</td></tr>
+    <tr><td>Pool villa</td><td>พูล วิล-ล่า</td><td>พูลวิลล่า</td></tr>
+    <tr><td>Sea-view</td><td>ซี-วิว</td><td>วิวทะเล</td></tr>
+    <tr><td>Garden-view</td><td>การ์-เด้น วิว</td><td>วิวสวน</td></tr>
+    <tr><td>Hillside villa</td><td>ฮิล-ไซด์ วิล-ล่า</td><td>วิลล่าบนเนินเขา</td></tr>
+    <tr><td>Spacious</td><td>สเพ-เชิส</td><td>กว้างขวาง</td></tr>
+    <tr><td>Cozy</td><td>โค-ซี่</td><td>อบอุ่น น่าอยู่</td></tr>
+    <tr><td>Peaceful</td><td>พีซ-ฟูล</td><td>เงียบสงบ</td></tr>
+  </table>
+</div>
+
+<div class="category">
+  <h2>🛏️ หมวดห้องพัก</h2>
+  <table>
+    <tr><th>English</th><th>คำอ่าน</th><th>ความหมาย</th></tr>
+    <tr><td>Bedroom</td><td>เบด-รูม</td><td>ห้องนอน</td></tr>
+    <tr><td>Master bedroom</td><td>มาส-เตอร์ เบด-รูม</td><td>ห้องนอนหลัก</td></tr>
+    <tr><td>King-size bed</td><td>คิง-ไซซ์ เบด</td><td>เตียงคิงไซส์</td></tr>
+    <tr><td>Twin beds</td><td>ทวิน เบดส์</td><td>เตียงแยก</td></tr>
+    <tr><td>Extra bed</td><td>เอ็กซ์-ทรา เบด</td><td>เตียงเสริม</td></tr>
+    <tr><td>En-suite bathroom</td><td>เอ็น-สูท บาธ-รูม</td><td>ห้องน้ำในตัว</td></tr>
+    <tr><td>Bathtub</td><td>บาธ-ทับ</td><td>อ่างอาบน้ำ</td></tr>
+    <tr><td>Rain shower</td><td>เรน เชา-เวอร์</td><td>ฝักบัวเรนชาวเวอร์</td></tr>
+    <tr><td>Living area</td><td>ลิฟ-วิ่ง แอ-เรีย</td><td>พื้นที่นั่งเล่น</td></tr>
+    <tr><td>Dining area</td><td>ได-นิ่ง แอ-เรีย</td><td>พื้นที่ทานอาหาร</td></tr>
+  </table>
+</div>
+
+<div class="category">
+  <h2>🏊‍♂️ หมวดสิ่งอำนวยความสะดวก</h2>
+  <table>
+    <tr><th>English</th><th>คำอ่าน</th><th>ความหมาย</th></tr>
+    <tr><td>Facilities</td><td>ฟะ-ซิ-ลิ-ที่ส</td><td>สิ่งอำนวยความสะดวก</td></tr>
+    <tr><td>Amenities</td><td>อะ-เม-นิ-ที่ส</td><td>ของใช้ภายในห้อง</td></tr>
+    <tr><td>Private swimming pool</td><td>ไพร-เวท สวิม-มิ่ง พูล</td><td>สระว่ายน้ำส่วนตัว</td></tr>
+    <tr><td>Free Wi-Fi</td><td>ฟรี ไว-ไฟ</td><td>ไวไฟฟรี</td></tr>
+    <tr><td>Smart TV</td><td>สมาร์ท ที-วี</td><td>สมาร์ททีวี</td></tr>
+    <tr><td>Mini bar</td><td>มินิ บาร์</td><td>มินิบาร์</td></tr>
+    <tr><td>Kitchen / Kitchenette</td><td>คิท-เช่น</td><td>ห้องครัว / ครัวเล็ก</td></tr>
+    <tr><td>Coffee machine</td><td>คอฟ-ฟี่ มะ-ชีน</td><td>เครื่องชงกาแฟ</td></tr>
+    <tr><td>Safe box</td><td>เซฟ บ็อกซ์</td><td>ตู้นิรภัย</td></tr>
+    <tr><td>Hair dryer</td><td>แฮร์ ดราย-เออร์</td><td>ไดร์เป่าผม</td></tr>
+  </table>
+</div>
+
+<div class="category">
+  <h2>🛎️ หมวดการบริการ</h2>
+  <table>
+    <tr><th>English</th><th>คำอ่าน</th><th>ความหมาย</th></tr>
+    <tr><td>Front desk</td><td>ฟร้อนท์ เดสก์</td><td>แผนกต้อนรับ</td></tr>
+    <tr><td>Reception</td><td>รี-เซพ-ชั่น</td><td>เคาน์เตอร์ต้อนรับ</td></tr>
+    <tr><td>Housekeeping</td><td>เฮาส์-คีป-ปิ้ง</td><td>แม่บ้าน</td></tr>
+    <tr><td>Room service</td><td>รูม เซอร์-วิส</td><td>รูมเซอร์วิส</td></tr>
+    <tr><td>Daily cleaning</td><td>เดล-ลี่ คลี-นิ่ง</td><td>ทำความสะอาดทุกวัน</td></tr>
+    <tr><td>Airport transfer</td><td>แอร์-พอร์ต แทรน-สเฟอร์</td><td>รถรับส่งสนามบิน</td></tr>
+    <tr><td>In-villa dining</td><td>อิน วิล-ล่า ได-นิ่ง</td><td>ทานอาหารในวิลล่า</td></tr>
+  </table>
+</div>
+
+<div class="category">
+  <h2>💬 ประโยคใช้หน้างาน</h2>
+  <div class="sentence">
+    <div class="eng">Welcome to our villa.</div>
+    <div class="read">เวล-คัม ทู อาว วิล-ล่า</div>
+    <div class="thai">ยินดีต้อนรับสู่วิลล่าของเรา</div>
+  </div>
+  <div class="sentence">
+    <div class="eng">This villa comes with a private swimming pool.</div>
+    <div class="read">ดิส วิล-ล่า คัมส์ วิธ อะ ไพร-เวท สวิม-มิ่ง พูล</div>
+    <div class="thai">วิลล่านี้มีสระว่ายน้ำส่วนตัว</div>
+  </div>
+  <div class="sentence">
+    <div class="eng">If you need any assistance, please let us know.</div>
+    <div class="read">อิฟ ยู นีด เอน-นี่ อะ-ซิส-แทนซ์ พลีส เลท อัส โนว์</div>
+    <div class="thai">หากคุณต้องการความช่วยเหลือใด ๆ โปรดแจ้งให้เราทราบ</div>
+  </div>
+  <div class="sentence">
+    <div class="eng">Housekeeping is available daily.</div>
+    <div class="read">เฮาส์-คีป-ปิ้ง อีส อะ-เว-ละ-เบิล เดล-ลี่</div>
+    <div class="thai">บริการแม่บ้านมีให้บริการทุกวัน</div>
+  </div>
+  <div class="sentence">
+    <div class="eng">Good morning / Good afternoon / Good evening.</div>
+    <div class="read">กู๊ด มอร์-นิ่ง / กู๊ด แอฟ-เทอะ-นูน / กู๊ด อีฟ-นิ่ง</div>
+    <div class="thai">สวัสดีตอนเช้า / ตอนบ่าย / ตอนเย็น</div>
+  </div>
+    <div class="sentence">
+    <div class="eng">May I have your name, please?</div>    
+    <div class="read">เมย์ ไอ เฮลป์ ยู วิธ ยัวร์ ลัก-เกจ</div>
+    <div class="thai">ขอทราบชื่อได้ไหมคะ/ครับ</div>
+  </div>
+      <div class="sentence">
+    <div class="eng">Please follow me.</div>    
+    <div class="read">พลีส ฟอล-โลว์ มี</div>
+    <div class="thai">กรุณาตามมาทางนี้</div>
+  </div>
+        <div class="sentence">
+    <div class="eng">Your villa is ready.</div>    
+    <div class="read">ยัวร์ วิล-ล่า อีส เรด-ดี้</div>
+    <div class="thai">วิลล่าของคุณพร้อมแล้ว</div>
+  </div>
+          <div class="sentence">
+    <div class="eng">This is the living area.</div>    
+    <div class="read">ธิส อีส เดล-ลิง อีเรีย</div>
+    <div class="thai">นี่คือพื้นที่นั่งเล่น</div>
+  </div>
+            <div class="sentence">
+    <div class="eng">The bedroom is on the second floor.</div>    
+    <div class="read">เดอะ เบด-รูม อีส ออน เดอะ เซค-เคินด์ ฟลอร์</div>
+    <div class="thai">ห้องนอนอยู่ชั้นที่สอง</div>
+  </div>
+              <div class="sentence">
+    <div class="eng">Breakfast is served from 7 to 10 a.m.</div>    
+    <div class="read">เบรค-ฟัสต์ อีส เซิร์ฟด ฟรอม เซเว่น ทู เท็น เอ-เอ็ม</div>
+    <div class="thai">อาหารเช้าให้บริการ 7–10 โมง</div>
+  </div>
+</div>
+
+
+<script>
+  function toggleMode() {
+    document.body.classList.toggle('dark');
+  }
+</script>
+
+</body>
+</html>
